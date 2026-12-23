@@ -1,4 +1,4 @@
-# AI Editor Skills — Multi-Agent Animation & Video Production Pack
+# doomV — Multi-Agent Animation & Video Production Pack
 
 **Compatible with:** **Google Antigravity** · **OpenAI Codex** · **Claude Code** · **Cursor** · **Windsurf** · **GitHub Copilot** · Any `SKILL.md`-compatible agent
 
@@ -47,8 +47,8 @@ A complete multi-agent skill bundle for directing, animating, rendering, voicing
 
 ### Google Antigravity
 - **Install as a full plugin bundle (`plugin.json` included):**
-  - macOS / Linux: clone or copy this repo folder into `~/.gemini/config/plugins/doomv-ai-editor-skills/`
-  - Windows: copy this repo folder into `%USERPROFILE%\.gemini\config\plugins\doomv-ai-editor-skills\`
+  - macOS / Linux: clone or copy this repo folder into `~/.gemini/config/plugins/doomv/`
+  - Windows: copy this repo folder into `%USERPROFILE%\.gemini\config\plugins\doomv\`
 - **Or install standalone skills:** copy `skills/*` into `~/.gemini/config/skills/` (global) or `<your-project>/.agents/skills/` (workspace-only).
 
 ### OpenAI Codex (CLI & Desktop App)

@@ -1,5 +1,5 @@
 {
-  "name": "doomv-ai-editor-skills",
+  "name": "doomv",
   "description": "Multi-agent AI video, 2D-in-3D animation, Blender .glb + Remotion/HyperFrames, and broadcast audio mastering skills with 6 visual style blueprints.",
   "suggestedPrompts": [
     "Use doomv-threejs-cinematic to direct and QA a 75-90s vertical bold-inked 2D-in-3D Short with Vertigo dolly-zoom, 3D prop flips, and -14.5 LUFS mastering",

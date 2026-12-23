@@ -260,7 +260,7 @@ This skill follows the open `SKILL.md` standard and ships with both an Antigravi
 
 | Agent | Drop-In Install Location |
 | :--- | :--- |
-| **Google Antigravity** | Copy bundle to `~/.gemini/config/plugins/doomv-ai-editor-skills/` (or `%USERPROFILE%\.gemini\config\plugins\doomv-ai-editor-skills\`), or copy `skills/*` into `~/.gemini/config/skills/` or `<project>/.agents/skills/` |
+| **Google Antigravity** | Copy bundle to `~/.gemini/config/plugins/doomv/` (or `%USERPROFILE%\.gemini\config\plugins\doomv\`), or copy `skills/*` into `~/.gemini/config/skills/` or `<project>/.agents/skills/` |
 | **OpenAI Codex** | Copy `skills/*` into `~/.codex/skills/` (global) or `<project>/.agents/skills/` (project) |
 | **Claude Code** | Install repo as plugin via `.claude-plugin/plugin.json`, or copy `skills/*` into `~/.claude/skills/` or `<project>/.claude/skills/` |
 | **Cursor** | Copy `skills/*` into `~/.cursor/skills/` or `<project>/.cursor/skills/` |

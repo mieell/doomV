@@ -1,5 +1,5 @@
 {
-  "name": "doomv-ai-editor-skills",
+  "name": "doomv",
   "version": "1.1.0",
   "description": "Multi-agent AI video, 2D-in-3D animation, Blender .glb + Remotion/HyperFrames, and broadcast audio mastering skills with 6 visual style blueprints.",
   "skills": "./skills"
