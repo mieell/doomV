@@ -1,0 +1,4 @@
+interface:
+  display_name: "DOOMV Three.js Cinematic"
+  short_description: "Bold-inked 2D-in-3D cinema cameras, audio & QA"
+  default_prompt: "Use $doomv-threejs-cinematic to direct, animate, render, and QA a bold-inked 2D-in-3D Short with custom cinema cameras, -14.5 LUFS audio, and 2 fps contact-sheet checks."

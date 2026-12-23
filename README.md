@@ -20,10 +20,20 @@ A complete multi-agent skill bundle for directing, animating, rendering, voicing
 
 ---
 
+## Three.js Cinematic Camera & Bold-Inked 2D-in-3D Showcase (`doomv-threejs-cinematic`)
+
+| 1. 2-Sided 3D Prop Flip + Rack Focus | 2. Hitchcock Vertigo Dolly-Zoom | 3. Bold-Inked Cel Hero + Lightning | 4. Grand Crane Pullback Scale Reveal |
+| :---: | :---: | :---: | :---: |
+| ![Two-sided 3D prop flip and rack focus](skills/doomv-threejs-cinematic/samples/01-tva-card-rack-focus.jpg) | ![Hitchcock Vertigo dolly-zoom and telemetry screens](skills/doomv-threejs-cinematic/samples/02-vertigo-dolly-zoom.jpg) | ![Bold-inked cel hero with lightning and solar halo](skills/doomv-threejs-cinematic/samples/03-cel-hero-volumetric-lightning.jpg) | ![Grand crane pullback colossal silhouette reveal](skills/doomv-threejs-cinematic/samples/04-crane-pullback-scale.jpg) |
+| Physical card spin transitions depth of field straight into macro artwork | Synchronized `34 mm → 62 mm` dolly + FOV warp framed by emissive screens | `NOINK` layer-3 cel rig + `alphaTest` lightning cards + solar halo | Colossal foreground silhouette towering above cel-shaded `InkPass` architecture |
+
+---
+
 ## Included Skills
 
 | Skill | What It Powers |
 | :--- | :--- |
+| [**DOOMV Three.js Cinematic**](skills/doomv-threejs-cinematic/SKILL.md) | Bold-inked 2D-in-3D `Pen`/`CartoonActor` rigs (`NOINK` layer 3), 9-move cinema camera choreography & motivated 3D transitions, `twoTone()` + `InkPass` cel worlds, `-14.5 LUFS` audio, TV-range `bt709` mux, and 3-stage QA gates. |
 | [**DOOMV Studio**](skills/doomv-studio/SKILL.md) | 6-style visual animation router (with screenshots), hardware-tier scaling guide (`<= 4 GB` through `16+ GB`), Blender `.glb` + Remotion/HyperFrames recipes, and 6 starter code/CLI/shot-list templates. |
 | [**Shorts Production**](skills/shorts-production/SKILL.md) | Hook-to-payoff storyboarding, image keyframing, multi-act "What If" comic/anime structure, clay-vinyl diorama rules, and quoted-only lip-sync gates. |
 | [**Broadcast Audio Mastering**](skills/broadcast-audio-mastering/SKILL.md) | Free local CPU `kokoro-onnx` & `edge-tts` neural voice synthesis, Spotify `pedalboard` vocal chain, `np.memmap` spatial sidechain mixing, and two-pass `-14.5 LUFS` FFmpeg mastering. |
@@ -69,6 +79,8 @@ Copy any prompt below after installing the pack:
    > *"Use `doomv-studio` Clay-Vinyl Diorama mode to build a 6-shot look-dev sheet in Blender EEVEE (`AgX - Punchy`), render character action on twos (`15 -> 30 fps`), and enforce quoted-only lip-sync."*
 4. **Broadcast Audio & Spatial Mix (`48 kHz`):**
    > *"Use `broadcast-audio-mastering` to synthesize CPU Kokoro narration with `Pedalboard` vocal EQ, sidechain-duck the ambient music bed, and master to `-14.5 LUFS` / `<= -1.0 dBTP`."*
+5. **Bold-Inked 2D-in-3D Cinema Short (`9:16`):**
+   > *"Use `doomv-threejs-cinematic` to direct and QA a 75–90s vertical (`1080×1920`, `30 fps`) bold-inked 2D-in-3D Short using the 9-move cinema camera vocabulary (Vertigo dolly-zoom, 3D prop flips, match-cuts, crane reveal), `NOINK` layer 3 isolation, `-14.5 LUFS` mastering, TV-range `bt709` mux, and `2 fps` contact-sheet audit."*
 
 ---
 

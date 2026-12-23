@@ -24,7 +24,7 @@ Pick the visual style that fits the story and render stack:
 | Style | Format | Recommended Stack | Visual Signature |
 | :--- | :--- | :--- | :--- |
 | **1. Cosmic Scale / Disaster / Megalophobia Cinema** | `16:9` `1080p30` (`10–12 min`) | Blender `.glb` sets + 2.5D Z-displaced relief hero + `@remotion/three` (`InkPass`, `LensBlur`, `Bloom`, `CinematicGrade`) | `1.70 m` POV rig, `20–24 mm` vs `100–160 mm` lens dichotomy, cloud sandwiches, Rayleigh haze floor. |
-| **2. Comic / Anime "What If" Story Shorts** | `9:16` / `16:9` (`75–115 s`) | `@remotion/three` + Canvas2D `Pen` cel-shaded rigs (`#1c1422` ink, 2-bone IK) + aura VFX | On-twos character poses, 2-frame hit-stops, quoted-only lip-sync, B&W ink impact frames. |
+| **2. Comic / Anime "What If" Story Shorts** | `9:16` / `16:9` (`75–115 s`) | `@remotion/three` + Canvas2D `Pen` cel-shaded rigs (`#1c1422` ink, 2-bone IK) + aura VFX — see [`doomv-threejs-cinematic`](../doomv-threejs-cinematic/SKILL.md) | `NOINK` layer 3 isolation, 9-move cinema camera choreography (Vertigo dolly-zoom, 3D prop flips, match-cuts, crane reveals), TV-range `bt709` mux. |
 | **3. Tactile 3D Clay-Vinyl Stop-Motion Diorama** | `9:16` / `16:9` (`30–90 s`) | Blender EEVEE (`AgX - Punchy`, tilt-shift DoF, `<= 150k` tris, `1K–2K` packed textures) + HyperFrames/GSAP | Character action **on twos (`15 fps -> 30 fps`)**, rounded clay rigs, whip-pans & live HUD callouts. |
 | **4. Fast Kinetic Motion Graphics / Explainers / Lore HUD** | `9:16` / `16:9` (`30–90 s`) | HyperFrames + GSAP articulated SVG rigs + 3D CSS comic-panel cards | Crisp bold-ink panel split-screens, SVG line-boil, kinetic callouts, fast iteration. |
 | **5. First-Person POV / Portal / Memory-Dive Sequences** | `9:16` / `16:9` | Single scripted OpenGL/Three.js stage (`stage.py`) with dual color render targets + `4x` MSAA | Continuous camera clock through mirror/portal transitions, wet/pooled pavement roughness, luma-flicker QA. |
@@ -111,6 +111,11 @@ Use when ultra-detailed illustrated characters need fast turns over lightweight 
 - Audition local voices on a full sentence, a name, and a difficult term. Align to the supplied transcript, fix split names before grouping words, and keep caption overrides separate from the SRT.
 - For portals, render the destination camera to a second color target, sample that view inside the opening, and expand the boundary until the second camera fills the frame while keeping the camera clock continuous; inspect outgoing, crossing, and incoming frames for solid fills.
 - Drive tire spin by `travel / radius`, keep wheel ignition separate from spoke rotation, split wet pavement into rough and pooled zones, and scan decoded frames for adjacent/reversing luma flicker before final master review.
+
+### Environmental Horror, Anti-Flicker & Live Screen Gates
+- **Analytic Anti-Shimmering (`fwidth()`):** Multiply procedural brick, window-grid, and brushed-metal contrasts by `1.0 - smoothstep(..., length(fwidth(uv)))` so high-frequency city architecture fades cleanly into spatial averages during slow dollies without temporal flicker.
+- **Live In-World Screens:** Render dynamic short-form video reels, lock-screen push notifications (`23:14`), and playable HUD monitors directly into active textures on phone/monitor quads rather than static placeholders, keeping caption safe zones strictly clear of bottom phone text.
+- **Spatial Occlusion & Silent Discoveries:** Muffle exterior audio when wearing headphones or behind closed apartment doors, directionally pan eerie off-camera villain cues, mute background music during distant horror reveals (suppressing captions temporarily so viewers scan the rooftops), and validate two-step non-teleporting disappearances on exact matching compositions.
 
 ---
 
