@@ -1,9 +1,11 @@
 ---
 name: doomv-studio
-description: Produce and verify original DOOMV animated Shorts (1080x1920) and long-form widescreen films (1920x1080, 10-12 min) with visual animation style samples, hardware-tier scaling guides (low-VRAM <= 4 GB through 16+ GB), Blender .glb 3D worlds, 48 kHz spatial audio mastering, and starter templates.
+description: Produce and verify original DOOMV animated Shorts and widescreen films. Use for illustrated character design, expressive acting, cinematic transitions, 3D environments, hardware planning, audio mastering and visual QA.
 ---
 
 # DOOMV Studio
+
+For character-led graphic-novel Shorts, read [DOOMV illustrated performance](references/illustrated-performance.md) before storyboarding. Use the tapered ink, selective reflected color and gesture-driven cuts there. Test the face, interaction and transition in motion before the full render. Aim for 70–80 seconds on the next story unless its brief sets a different duration.
 
 ## 1. Core Studio Rules
 
@@ -24,7 +26,7 @@ Pick the visual style that fits the story and render stack:
 | Style | Format | Recommended Stack | Visual Signature |
 | :--- | :--- | :--- | :--- |
 | **1. Cosmic Scale / Disaster / Megalophobia Cinema** | `16:9` `1080p30` (`10–12 min`) | Blender `.glb` sets + 2.5D Z-displaced relief hero + `@remotion/three` (`InkPass`, `LensBlur`, `Bloom`, `CinematicGrade`) | `1.70 m` POV rig, `20–24 mm` vs `100–160 mm` lens dichotomy, cloud sandwiches, Rayleigh haze floor. |
-| **2. Comic / Anime "What If" Story Shorts** | `9:16` / `16:9` (`75–115 s`) | `@remotion/three` + Canvas2D `Pen` cel-shaded rigs (`#1c1422` ink, 2-bone IK) + aura VFX — see [`doomv-threejs-cinematic`](../doomv-threejs-cinematic/SKILL.md) | `NOINK` layer 3 isolation, 9-move cinema camera choreography (Vertigo dolly-zoom, 3D prop flips, match-cuts, crane reveals), TV-range `bt709` mux. |
+| **2. Comic / Anime "What If" Story Shorts** | `9:16` / `16:9` (story length follows the brief) | Illustrated rigs with articulated hands, expressive face controls and two-bone IK. See [`doomv-threejs-cinematic`](../doomv-threejs-cinematic/SKILL.md) for the Three.js implementation. | Match cuts, motivated focus changes and reaction holds. Verify force and contact with effects hidden, then check the final BT.709 encode. |
 | **3. Tactile 3D Clay-Vinyl Stop-Motion Diorama** | `9:16` / `16:9` (`30–90 s`) | Blender EEVEE (`AgX - Punchy`, tilt-shift DoF, `<= 150k` tris, `1K–2K` packed textures) + HyperFrames/GSAP | Character action **on twos (`15 fps -> 30 fps`)**, rounded clay rigs, whip-pans & live HUD callouts. |
 | **4. Fast Kinetic Motion Graphics / Explainers / Lore HUD** | `9:16` / `16:9` (`30–90 s`) | HyperFrames + GSAP articulated SVG rigs + 3D CSS comic-panel cards | Crisp bold-ink panel split-screens, SVG line-boil, kinetic callouts, fast iteration. |
 | **5. First-Person POV / Portal / Memory-Dive Sequences** | `9:16` / `16:9` | Single scripted OpenGL/Three.js stage (`stage.py`) with dual color render targets + `4x` MSAA | Continuous camera clock through mirror/portal transitions, wet/pooled pavement roughness, luma-flicker QA. |

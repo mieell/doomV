@@ -26,7 +26,7 @@ Build stylized illustrated characters on high-resolution Canvas2D sheets mounted
 
 - **Proportions & Silhouette:** Use tall athletic proportions (`~2.0 m` hero scale), distinct hairstyles, layered armor/pauldrons/helmets/crowns, sculpted hands with articulated fingers, and clear left/right weapon/prop silhouettes.
 - **Linework & Cel Value:** Paint bold `#1c1422` ink contours (`>= 3.2 px` stroke width on `512–768 px` character canvases) with volumetric two-tone shading, tapered expressive brows, rim highlights, and strong figure-ground contrast.
-- **Articulation & Acting:** Parent fingers to the wrist and solve wrist-to-prop contact before solving the elbow (`2-bone` analytical IK). Drive subtle breathing, eye-line turns, blinks, and cape/cloth overlap continuously. Keep **lip-sync quoted-only** (only animate mouths on direct character dialogue; never flap mouths during third-person narration).
+- **Articulation and acting.** Parent fingers to the wrist and solve wrist-to-prop contact before the elbow. Separate gaze, lids, asymmetric brows, cheek tension and mouth poses. Clip iris and highlights to the animated lid path using Canvas2D save/clip/restore. Include these controls in the texture cache key. Use silent expression changes under narration and lip-sync only the on-screen speaker.
 - **`NOINK` Layer Isolation (Critical):** Assign 2D character sprites, sky domes, volumetric cones, billboards, and glowing particle cards to dedicated layer `NOINK` (e.g., `layer 3`) so post-process `InkPass` outlines the 3D environment sharply without double-inking or corrupting character alpha edges.
 - **Production Geometry Rules:**
   - Always place a solid rear hair cap behind crowns, headbands, or open-back helmets so angled shots never reveal bald/transparent gaps.
@@ -47,6 +47,8 @@ Build stylized illustrated characters on high-resolution Canvas2D sheets mounted
   `fovDeg = 2 * atan(gate / (2 * lensMm)) * (180 / PI)`
 
 ### Reusable 9-Move Cinema Vocabulary
+Choose moves for the information they reveal. For illustrated Shorts, follow the [performance and transition examples](../doomv-studio/references/illustrated-performance.md). Project the outgoing landmark through the actual camera into normalized screen coordinates. Compare position, apparent scale, travel direction and focus with the incoming shot. Keep an intentional change visible. Use a direct cut or an unmoving reaction when the action already carries the moment.
+
 1. **Macro Eye Reverse-Pull:** Start at `70 mm` on an eye/detail reflection and reverse-pull rapidly to `28 mm` establishing scale.
 2. **Two-Sided 3D Prop Flip + Rack Focus:** Spin a textured 3D prop (card, badge, tablet) `180°` in foreground while racking focus from holder to reverse artwork.
 3. **Physical Portal / Timedoor Push-Through:** Fly the camera continuously through a luminous doorway/frame whose interior hosts the destination scene.
@@ -105,7 +107,7 @@ Verify `av_delta_sec <= 0.05s` between decoded video and audio durations.
 
 Never declare a render complete just because an MP4 file exists:
 
-1. **Stage 1 — Per-Beat Preview Stills (Pre-Render Gate):** Render keyframe stills for every beat and transition. Visually inspect silhouettes, headroom, rear hair caps, `InkPass` leg/edge intersections, prop/wrist contact, screen perspective, and caption safe zones. Fix defects before committing to the full encode.
+1. **Stage 1 — Stills and motion.** Inspect silhouettes, headroom, rear hair caps, ink intersections, hand contact and caption clearance. Play the hardest interaction with effects off and on. Frame-step the tightest blink, each contact and both sides of the cuts. Check motion at normal speed. Fix defects before the full encode.
 2. **Stage 2 — Automated Decoded Export Audit:** Inspect the actual final MP4 with:
    - `ffprobe`: exact resolution, `30/1 fps`, `h264`, `yuv420p`, `bt709` TV range, exact frame count (independent of container duration), and `av_delta_sec`.
    - `ebur128=peak=true`: integrated LUFS (`-14` to `-16 LUFS`) and true peak (`<= -1.0 dBTP`).
