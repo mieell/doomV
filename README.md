@@ -6,6 +6,8 @@ A complete multi-agent skill bundle for directing, animating, rendering, voicing
 
 ---
 
+New DOOMV Shorts start with the [channel profile](skills/doomv-production/SKILL.md) and [cel animation guide](skills/doomv-studio/references/cel-cinema.md). The guide covers character acting, camera choreography, lighting, anti-aliasing and narration sync.
+
 ## Visual Style Showcase (`doomv-studio`)
 
 | 1. Megalophobia & Cosmic Disaster (`16:9`) | 2. Comic / Anime "What If" 3D + Cel (`16:9` / `9:16`) | 3. Tactile Clay-Vinyl Stop-Motion (`Blender EEVEE`) |

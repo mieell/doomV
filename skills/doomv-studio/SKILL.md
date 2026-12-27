@@ -5,14 +5,14 @@ description: Produce and verify original DOOMV animated Shorts and widescreen fi
 
 # DOOMV Studio
 
-For character-led graphic-novel Shorts, read [DOOMV illustrated performance](references/illustrated-performance.md) before storyboarding. Use the tapered ink, selective reflected color and gesture-driven cuts there. Test the face, interaction and transition in motion before the full render. Aim for 70–80 seconds on the next story unless its brief sets a different duration.
+For new DOOMV channel Shorts, start with [sculpted cel animation](references/cel-cinema.md). When the brief specifies drawn characters, follow [illustrated performance](references/illustrated-performance.md). Use the format router below for other projects.
 
 ## 1. Core Studio Rules
 
 1. Check footage references at representative times and around cuts. Decode motion, staging, capture, timing, and sound without copying artwork, shot design, or branding. Note missing and duplicate sources.
 2. Anchor claims in the exact film scene, comic issue, or scientific paper. Separate **confirmed lore**, **established real-world science**, **original fictional assumptions**, and **speculative consequences** in a claim-by-claim research ledger. Never present invented physics or timelines as facts.
 3. For vertical Shorts (`9:16`), structure `hook → context → evidence → escalation → payoff`. For long-form speculative disaster/first-contact films (`10–12 min`, `16:9`), structure chapters along `HOOK → IMMERSION → CURIOSITY → DISCOVERY → ESCALATION → REVELATION → HUMAN CONFLICT → PAYOFF`, alternating spectacle with intimate human scenes and `3–8 s` silent holds.
-4. Preserve DOOMV's signature illustrated identity: `#1c1422` bold-ink outlines, two-tone cel shading, grounded shoes, 2-bone analytical IK limbs, subtle eye/brow/blink acting, and distinct hairstyles/silhouettes inside textured 3D environments. Never use blocky/voxel chibi silhouettes unless explicitly requested.
+4. Preserve DOOMV's signature illustrated identity: `#1c1422` bold-ink outlines, two-tone cel shading, grounded shoes, 2-bone analytical IK limbs, subtle eye/brow/blink acting, and distinct hairstyles/silhouettes inside detailed 3D environments with stable, clean surfaces. Never use blocky/voxel chibi silhouettes unless explicitly requested.
 5. Author reusable 3D architecture, interiors, spacecraft, and megastructures cleanly via headless Python `bpy` (`Blender 5.2+ LTS`) saved to `.blend` + `.glb`, paired locally with FFmpeg, Kokoro ONNX, and Pedalboard. Audit third-party repos before installation; reject `CC-BY-NC` weights and high-VRAM dependencies that exceed target GPU headroom.
 6. Enforce mandatory visual proof gates (representative test sequences + thumbnails inspected as actual rendered images) before full sequence rendering. Check clipping, floor contact, horizon/ground plane overlaps, scale sightlines, hand intersections, subtitle legibility, black/frozen frames, and audio loudness.
 7. Only upload or publish after explicit user approval of the final master. Respect `"do not upload automatically"` directives with `privacy: "private"` local packaging.
