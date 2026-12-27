@@ -1,6 +1,6 @@
 {
   "name": "doomv",
-  "version": "1.1.0",
-  "description": "Multi-agent AI video, 2D-in-3D animation, Blender .glb + Remotion/HyperFrames, and broadcast audio mastering skills with 6 visual style blueprints.",
+  "version": "2.0.0",
+  "description": "DOOMV cinematic Shorts with sculpted 3D characters, bold ink, cel shading and narration-driven action.",
   "skills": "./skills"
 }

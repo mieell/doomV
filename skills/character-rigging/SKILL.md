@@ -1,8 +1,6 @@
 ---
 name: character-rigging
-description: >-
-  Builds and validates articulated character rigs in Blender 5.2 (IK/FK limbs, foot locks,
-  hand grip constraints, facial controls) and Three.js/Remotion (two-bone world-space arm IK).
+description: Guide DOOMV character rigging for sculpted cel-shaded 3D Shorts in ModernGL.
 ---
 
 # Character Rigging
@@ -10,7 +8,7 @@ description: >-
 ## Required Controls
 - **Spine & Pelvis:** Root motion bone + hip/COG bone + chest tilt so weight shifts naturally during walks, leaps, and punches.
 - **Limbs (IK/FK):** Upper arm, elbow hinge, forearm, wrist/hand pivot; thigh, knee hinge, shin, ankle/foot pivot. **No detached floating hands or feet.**
-- **Prop Attachment:** Use explicit world-space target locking (`Child Of` constraint keyed at grab frame in Blender; `solveArm()` + `handWorld()` in Three.js). Props must follow the hand exactly without teleporting.
+
 - **Facial Controls:** Independent eyes (look-at / direction), eyelids (blink), brows (neutral, angry, worried, raised), and mouth shapes (quoted dialogue lip-sync only — never flap under narration).
 
 ## DOOMV face and hand controls
@@ -26,3 +24,4 @@ description: >-
 4. Overhead reach & forward grip around a prop
 5. Head turn & torso follow-through (no neck detachment)
 6. Expression sweep (6 emotions readable at mobile thumbnail size)
+Lock prop grips in world space. Solve elbows from a stable bend direction and check the finger wrap during weight transfer.

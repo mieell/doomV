@@ -17,9 +17,9 @@ Map every spoken beat (`(beat, "trigger phrase")`) to a concrete row:
 - **Acting & Expression Trigger Words** (exact word where expression/grab/impact fires)
 - **Sound-Off Readability Tag** (1-3 crisp unlit words when helpful for muted scrollers)
 
-## DOOMV illustrated shot plan
+## DOOMV cel shot plan
 
-Before coding, add the following to the existing shot rows for character-led Shorts. Read the [performance and cut examples](../doomv-studio/references/illustrated-performance.md).
+Before coding, add the following to the existing shot rows for character-led Shorts. Read the [DOOMV cel animation guide](../doomv-studio/references/cel-cinema.md).
 
 | Actor's decision | Physical state | Cut and sound | Proof to capture |
 | --- | --- | --- | --- |

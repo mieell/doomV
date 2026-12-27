@@ -1,8 +1,6 @@
 ---
 name: expressive-character-animation
-description: >-
-  Applies the 12 principles of animation, Blender 5.2 layered Actions/slots, foot-plant
-  verification, secondary motion, and natural acting beats for both DOOMV and FLIPBOOK.
+description: Guide DOOMV expressive character animation for sculpted cel-shaded 3D Shorts in ModernGL.
 ---
 
 # Expressive Character Animation
@@ -22,8 +20,3 @@ description: >-
 For DOOMV, replace the generic blink cadence above with blinks motivated by changes of attention. Key an intention and its reversal. Let the pupils arrive before the head, the supporting hip shift before the reach, and the fingers close after contact. Stagger the brow, mouth and breath. Show two actors processing the event at different speeds. Allow a held reaction to finish.
 
 Label support intervals as planted, airborne or skidding under force. Lock the planted sole in world space. During an intentional skid, compress the stance, move the root with the boots, align the scrape with travel and show the catch and replant. Let cloth overshoot and settle. Verify the scene muted, first with a fixed camera and effects off, then through the final camera with the effects visible.
-
-## Blender 5.2 API Guardrails
-- Always call `scene.frame_set(f)` before reading/evaluating world transforms.
-- Use Blender 5.x Actions/slots cleanly (avoid legacy deprecated `action.fcurves` shortcuts when creating layered strips; use `obj.keyframe_insert(...)` and explicit Bézier handle setup on action channelbags or verified 5.2 helpers).
-- Animate purely as a deterministic function of frame/time in Three.js (zero `Math.random()` or `Date.now()`).

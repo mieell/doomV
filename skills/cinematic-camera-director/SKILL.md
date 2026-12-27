@@ -1,19 +1,16 @@
 ---
 name: cinematic-camera-director
-description: >-
-  Designs story-motivated 3D cameras, 24-70mm lens grammar, first-person POV rigs,
-  continuous Shorts beat moves, smooth transitions, and spatial continuity in Blender and Three.js.
+description: Guide DOOMV cinematic camera director for sculpted cel-shaded 3D Shorts in ModernGL.
 ---
 
 # Cinematic Camera Director
 
 ## Two Distinct Camera Grammars
 - **Vertical Shorts (`9:16`):** Continuous beat-driven moves (~50-60 beats/min), symmetric ease (~19 frames starting ~6 frames before keyword), gentle `3%/s` drift between beats so energy stays alive, faces placed in upper 30-45% height so captions at 70% never overlap. Transitions via dolly/pass-by/whip/portal push-through rather than dead hard cuts.
-- **Long-Form (`16:9`):** Calm cinema holds (`3-6 s` per framing, inserts `>= 2 s`), classic coverage (establishing wide -> medium -> close-up -> reverse), locked 180-deg line, subtle eased push on ~1 in 3 holds (`6-14%`), zero gratuitous orbits or handheld wobble.
 
-## DOOMV illustrated transitions
+## DOOMV cel transitions
 
-For character stories, use the [illustrated cut examples](../doomv-studio/references/illustrated-performance.md) in place of a fixed beat rate, continuous drift or a required rotation of angles. Follow the actor's attention. Let a quiet camera reveal a tremor, eye movement or interrupted gesture.
+For character stories, use the [DOOMV cel animation guide](../doomv-studio/references/cel-cinema.md) in place of a fixed beat rate, continuous drift or a required rotation of angles. Follow the actor's attention. Let a quiet camera reveal a tremor, eye movement or interrupted gesture.
 
 - **Identity.** Save the outgoing pupil position, eye width and lid angle in screen space. Cut to the matching eye and change only the reflection first. Hold long enough to recognize the resemblance, then reveal the new context.
 - **Movement.** Cut mid-arc to the next phase from a closer angle. Preserve hand ownership, gaze, axis and apparent direction. Keep the moment of impact visible once.

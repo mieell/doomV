@@ -1,8 +1,6 @@
 ---
 name: visual-effects-director
-description: >-
-  Directs restrained, cinematic supernatural, cosmic, energy, portal, lightning, fog,
-  and compositor VFX in Three.js GLSL and Blender 5.2 Eevee without masking weak animation.
+description: Guide DOOMV visual effects director for sculpted cel-shaded 3D Shorts in ModernGL.
 ---
 
 # Visual Effects Director
@@ -15,4 +13,4 @@ Show the cause in the set before the glow. Establish a recognizable object, the 
 1. **Reinforce Acting, Never Replace It:** VFX reacts to character motion, impact contact, and lighting cues. Never dump random particles to disguise stiff poses or empty backgrounds.
 2. **Restrained Bloom & Emissive Cap:** Keep emissive cores `<= 1.0-1.2` and saturated; bloom strictly on practical cores (lanterns, portal rims, runes, lightning arcs, eyes) so frames never wash into cream haze.
 3. **Deterministic Simulation:** Every bolt, spark, mist drift, and portal swirl must be a pure function of `frame` / `t` (seeded pseudo-random). Zero `Math.random()` or unbaked non-deterministic sims.
-4. **3 GB VRAM Limits:** Avoid heavy high-voxel fluid/smoke simulations in Blender. Prefer layered translucent additive planes, GLSL shader noise, `CatmullRomCurve3` energy tubes, `InstancedMesh` particles (`<= 400`), and Blender Eevee compositor Glare.
+For a 3 GB GPU, reuse instanced geometry, cache static sets and render one shot at a time.
