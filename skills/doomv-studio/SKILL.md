@@ -34,3 +34,7 @@ Read the [animation guide](references/cel-cinema.md) and [channel profile](../do
 3. Build depth through landmarks, moving backgrounds and foreground occlusion. Rehearse the full camera path before adding bloom.
 4. Render a close-up, the fastest action and the ending. Watch muted at phone size, then with sound. Fix unclear force, slipping props, clipped faces and shimmering edges before the full render.
 5. Verify the encoded masters, caption positions, audio peaks and matching cover. Keep working assets local.
+
+## Before a full render
+
+Review [stepped poses and weight timing](../expressive-character-animation/SKILL.md), then run the [contact audit](scripts/README.md#motion-checks). Inspect the rendered contact and release too. A correct rig can still draw the prop at the wrong position.

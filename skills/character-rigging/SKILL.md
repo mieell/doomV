@@ -25,3 +25,7 @@ description: Use for DOOMV 3D Shorts to fix sliding feet, flipping elbows, weak 
 5. Head turn & torso follow-through (no neck detachment)
 6. Expression sweep (6 emotions readable at mobile thumbnail size)
 Lock prop grips in world space. Solve elbows from a stable bend direction and check the finger wrap during weight transfer.
+
+## Before a full render
+
+Review [stepped poses and weight timing](../expressive-character-animation/SKILL.md), then run the [contact audit](../doomv-studio/scripts/README.md#motion-checks). Inspect the rendered contact and release too. A correct rig can still draw the prop at the wrong position.

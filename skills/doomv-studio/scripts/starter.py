@@ -1,5 +1,7 @@
 """Ten-second contact study. Orthographic camera, procedural ellipsoids, fixed elbow pole."""
-import sys
+import argparse
+from pathlib import Path
+from motion import audit, exposure
 from math import sin, cos, pi, sqrt, atan2, hypot
 import numpy as np
 import moderngl as gl
@@ -17,7 +19,30 @@ def ease(t):
     u = max(0,min(t,1))
     return u*u*(3-2*u)
 
-def main(output):
+def pose(frame, block=False):
+    k, camera, _ = exposure(frame, block=block)
+    lift = ease((k-90)/48)-ease((k-180)/44)
+    reach = ease((k-30)/46)-ease((k-248)/44)
+    grip = ease((k-76)/14)-ease((k-224)/24)
+    # Brace before the lift, transferring load up the chain.
+    def shift(delay):
+        return .045*(ease((k-80-delay)/10)-ease((k-102-delay)/30))
+    hips, chest, shoulder_x = (shift(d) for d in (0, 2, 4))
+    wrist = (.32-.14*lift-.63*(1-reach), -.48+.74*lift+.18*(1-reach))
+    shoulder = (-.39+shoulder_x, .016)
+    elbow = ik(shoulder, wrist)
+    ball = (wrist[0]+.16, wrist[1]) if 90 <= k < 224 else (.48, -.48)
+    return k/30, hips, chest, shoulder, elbow, wrist, ball, grip
+
+
+def main(output, block=False):
+    poses = [pose(f, block) for f in range(300)]
+    def markers(name, f):
+        wrist, ball = poses[f][5:7]
+        return (*wrist, .65), (ball[0]-.16, ball[1], .55+.10)
+    # Orthographic scale is 270 pixels per world unit. Include landing.
+    audit(Path(output).with_suffix(".contacts.csv"), [("grip", 90, 225)], markers, 2/270)
+
     ctx = gl.create_standalone_context(require=330)
     fb = ctx.simple_framebuffer((540,960))
     fb.use()
@@ -65,25 +90,18 @@ def main(output):
     movie.send(None)
     try:
         for frame in range(300):
-            t=frame/30
+            t,hips,chest,shoulder,elbow,wrist,(x,y),grip=poses[frame]
             fb.clear(.10,.09,.21)
             shape(-.25,.45,-1,1.12,1.12,.1,(.35,.25,.55))
-            shape(-.34,-.46,0,.43,.78,.21,navy)
+            shape(-.34+hips,-.46,0,.43,.78,.21,navy,(hips-chest)*2)
             shape(-.35,.51,.1,.49,.51,.29,gold)
             shape(-.32,.47,.34,.42,.34,.14,ink)
             gaze=ease((t-.45)/.36)-ease(t-8.6)
-            for x in [-.48,-.15]:
-                shape(x+.066*gaze,.53-.083*gaze,.495,.057,.105,.03,white)
+            for eye in [-.48,-.15]:
+                shape(eye+.066*gaze,.53-.083*gaze,.495,.057,.105,.03,white)
             shape(0,-1.52,.28,2,.84,.08,navy)
-            lift=ease((t-3)/1.6)-ease((t-6)/1.5)
-            reach=ease((t-1)/1.55)-ease((t-8.25)/1.45)
-            grip=ease((t-2.55)/.45)-ease((t-7.5)/.75)
-            x,y=.48-.14*lift,-.48+.74*lift
             shape(x,y,.55,.20,.20,.20,jade)
             shape(x-.05,y+.07,.741,.042,.026,.015,white)
-            wrist=(x-.16-.63*(1-reach),y+.18*(1-reach))
-            shoulder=(-.39,.016)
-            elbow=ik(shoulder,wrist)
             for a,b in [(shoulder,elbow),(elbow,wrist)]:
                 shape((a[0]+b[0])/2,(a[1]+b[1])/2,.41,.32,.104,.09,navy,atan2(b[1]-a[1],b[0]-a[0]))
             wx,wy=wrist
@@ -96,4 +114,8 @@ def main(output):
         movie.close()
 
 if __name__ == '__main__':
-    main(sys.argv[1])
+    parser = argparse.ArgumentParser()
+    parser.add_argument("output")
+    parser.add_argument("--block", action="store_true")
+    args = parser.parse_args()
+    main(args.output, args.block)

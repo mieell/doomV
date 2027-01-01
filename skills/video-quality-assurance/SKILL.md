@@ -31,3 +31,7 @@ Never rely on code inspection alone. Inspect the generated `review_*.jpg` pages,
 - Audio sync delta `<= 0.05 s`, encoded mix checked against [studio settings](../doomv-studio/settings.json)
 
 If any check fails, fix the root cause, re-render, and repeat the checks. Never fabricate scores.
+
+## Before a full render
+
+Review [stepped poses and weight timing](../expressive-character-animation/SKILL.md), then run the [contact audit](../doomv-studio/scripts/README.md#motion-checks). Inspect the rendered contact and release too. A correct rig can still draw the prop at the wrong position.

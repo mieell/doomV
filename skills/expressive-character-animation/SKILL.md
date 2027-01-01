@@ -5,10 +5,20 @@ description: Use for DOOMV 3D Shorts to stage gaze, weight transfer, finger clos
 
 # Expressive Character Animation
 
-## 12 Principles Checklist (Required on Every Key Beat)
-1. **Anticipation** before every jump, turn, punch, or reach (4–8 frames).
+## Before adding in-betweens
+
+Use a phone take of the same movement when available. For a new take, frame the whole body, floor and prop in profile or three-quarter view. Use a safe stand-in. Mark the first weight shift, plant, contact, peak load and settle. Convert source frame differences to 30 fps with round(delta * 30 / source_fps). Keep the timing and push the silhouette. If no footage is available, label the timing provisional.
+
+Block anticipation, contact, extreme and recovery with stepped keys. Inspect stills with flat fills at phone size. Check negative space between limbs, the line of action from support through the spine to the working hand, and the direction of force. Record accepted frame numbers or revise weak poses before smoothing. Lead a loaded move with hips, then chest, shoulder and hand about two frames apart. Let the free arm counterbalance. Avoid mirrored limbs and synchronized walkers.
+
+## Exposure and weight
+
+At 30 fps evaluate the camera every frame. Sample the character on twos and attach the prop to that same sampled hand transform. For fast travel that strobes, use ones only through that arc. Preserve exact contact keys. For a heavy impact, hold the contact pose and prop for 2–4 frames including the strike, then release into recoil. On the fastest swings draw a separate 1–2 frame directional smear immediately before contact. Keep the actual grip and collision shape unchanged. Skip smears on quiet lifts. Keep audio on the original clock.
+
+## Pose review
+1. **Anticipation** follows the reference. Start with 3–4 frames for a jab or 8–12 for a huge lift or hammer swing. Give heavier loads a slower recovery.
 2. **Squash & Stretch** (subtle on landings/impacts; restrained on realistic humanoids).
-3. **Slow In / Slow Out** — Bézier ease curves; zero robotic linear interpolation between key poses.
+3. **Spacing** follows the accepted poses. Ease a loaded start and settle. Preserve sharp impacts.
 4. **Arcs** on head turns, hand swings, and throws.
 5. **Secondary Action & Overlapping Action** — cape, hair, backpack, head, and arms lag/overshoot by 2–5 frames after torso stops.
 6. **Weight Transfer & Grounding** — shift hips over the planted foot; verify sole `z` equals support surface height during contact frames (zero floating, zero sliding).
