@@ -9,6 +9,8 @@ description: >-
 
 ## Default for new Shorts
 
+For every featured character, follow the [model selection and screen test](../character-modeling/SKILL.md). Reuse a suitable existing model or build an original one. Carry the approved model, lighting and camera references between shots and assistants. If the project is missing, ask for its reference renders before claiming an exact match.
+
 Use the sculpted, bold-ink 3D look of the Sentry duel and Thor vs. Glory. Follow the [cinematic animation guide](../doomv-studio/references/cel-cinema.md) from the first storyboard through export.
 
 ## Character and world design
