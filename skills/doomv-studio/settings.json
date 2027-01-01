@@ -1,0 +1,7 @@
+{
+  "integrated_lufs": -14.5,
+  "true_peak_max_dbtp": -1.0,
+  "narrator": {"voice": "en-US-AndrewMultilingualNeural", "rate": "+4%", "pitch": "-4Hz"},
+  "caption_accent": "gold",
+  "camera": "Hold until gaze, geography or action motivates a cut or move. No rotation quota."
+}

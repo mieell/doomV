@@ -28,6 +28,6 @@ Never rely on code inspection alone. Inspect the generated `review_*.jpg` pages,
 - Continuity (facing directions, screen axis, lighting consistency)
 - Inhabited background detail (no empty voids/default cubes)
 - Caption legibility & face clearance (also test reading the sheet muted!)
-- Audio sync delta `<= 0.05 s`, loudness in `[-15.5, -13.0] LUFS`, true peak `<= -1.0 dBTP`
+- Audio sync delta `<= 0.05 s`, encoded mix checked against [studio settings](../doomv-studio/settings.json)
 
 If any check fails, fix the root cause, re-render, and repeat the checks. Never fabricate scores.

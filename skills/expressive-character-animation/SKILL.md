@@ -1,6 +1,6 @@
 ---
 name: expressive-character-animation
-description: Guide DOOMV expressive character animation for sculpted cel-shaded 3D Shorts in ModernGL.
+description: Use for DOOMV 3D Shorts to stage gaze, weight transfer, finger closure and emotional reactions.
 ---
 
 # Expressive Character Animation

@@ -1,6 +1,6 @@
 ---
 name: character-rigging
-description: Guide DOOMV character rigging for sculpted cel-shaded 3D Shorts in ModernGL.
+description: Use for DOOMV 3D Shorts to fix sliding feet, flipping elbows, weak facial controls or slipping grips.
 ---
 
 # Character Rigging

@@ -21,6 +21,6 @@ Use the sculpted, bold-ink 3D look of the Sentry duel and Thor vs. Glory. Follow
 
 ## Pipeline Defaults (GTX 1060 3 GB)
 - **Engine.** Start with Python and ModernGL for portrait cel animation.
-- **Shorts (9:16).** Keep 1080×1920 at 30 fps. Time the cut to the approved voice track. Use the established VoiceStudio narration workflow and actual word timings. Hold complete phrases in the safe lower third and highlight selected keywords. Reserve silence for the payoff.
+- **Shorts (9:16).** Keep 1080×1920 at 30 fps. Time the cut to the approved voice track. Use the narrator in [studio settings](../doomv-studio/settings.json) and actual word timings. Hold complete phrases in the safe lower third and highlight selected keywords. Reserve silence for the payoff.
 - **Proof.** Before full render, inspect a lit turn, a complete close-up blink, a muted interaction with effects off and on, and both sides of every cinematic cut. Log observations for the exact frames reviewed.
 - **QA:** Follow [video quality assurance](../video-quality-assurance/SKILL.md) and visually inspect the contact sheets before delivery. Never auto-publish without explicit approval.

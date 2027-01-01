@@ -1,12 +1,9 @@
 ---
 name: cinematic-camera-director
-description: Guide DOOMV cinematic camera director for sculpted cel-shaded 3D Shorts in ModernGL.
+description: Use for DOOMV 3D Shorts to resolve flat staging, broken eyelines, clipping or unreadable cuts.
 ---
 
 # Cinematic Camera Director
-
-## Two Distinct Camera Grammars
-- **Vertical Shorts (`9:16`):** Continuous beat-driven moves (~50-60 beats/min), symmetric ease (~19 frames starting ~6 frames before keyword), gentle `3%/s` drift between beats so energy stays alive, faces placed in upper 30-45% height so captions at 70% never overlap. Transitions via dolly/pass-by/whip/portal push-through rather than dead hard cuts.
 
 ## DOOMV cel transitions
 
@@ -26,8 +23,8 @@ Review the last and first frames as a pair and the moving lead-in and exit toget
 - `70-85 mm`: Emotional close-ups, prop grips, gentle `f/2.8` shallow DoF.
 - `100+ mm`: Compressed skyline scale comparisons.
 
-## Anti-Flat-Staging Rule (Mandatory for Every Sequence)
-Never stage two consecutive straight-on, eye-level, dead-center medium shots. Rotate intentionally through:
+## Optional framing choices
+Choose a lens for the information the viewer needs. Keep the current angle if it still works.
 1. **Low-Angle Hero (`20-26 mm`)** — lens near ground looking steeply upward past a foreground prop to convey dominance and scale.
 2. **Over-the-Shoulder + Rack Focus (`45-55 mm`)** — foreground silhouette soft out of focus, shifting sharp focus onto the threat/subject behind.
 3. **Foreground Pass-By Wipe / Parallax Sweep (`28-35 mm`)** — glide closely behind a pillar, doorway, lantern, or shoulder to hide transitions naturally.

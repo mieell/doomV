@@ -1,6 +1,6 @@
 ---
 name: visual-effects-director
-description: Guide DOOMV visual effects director for sculpted cel-shaded 3D Shorts in ModernGL.
+description: Use for DOOMV 3D Shorts to time impacts and trails or fix glow obscuring the action.
 ---
 
 # Visual Effects Director
